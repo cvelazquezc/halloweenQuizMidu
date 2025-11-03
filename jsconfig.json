@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@retos/*": ["src/retos/*"],
+      "@tests/*": ["tests/*"]
+    }
+  }
+}
